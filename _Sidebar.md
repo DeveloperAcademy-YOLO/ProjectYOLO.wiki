@@ -3,7 +3,7 @@
 <details>
     <summary> Study </summary>
 
-- [Combine + CombineCocoa + MVVM](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/How-to-Use:-Combine---CombineCocoa---MVVM)
+- [Combine CombineCocoa MVVM](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/How-to-Use:-Combine---CombineCocoa---MVVM)
 
 </details>
 
