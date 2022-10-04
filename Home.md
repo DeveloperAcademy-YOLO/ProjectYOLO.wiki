@@ -7,6 +7,7 @@
 ## 💻 기술
 
 - Study
+    - [Combine CombineCocoa MVVM](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/How-to-Use:-Combine---CombineCocoa---MVVM)
 - Trouble Shooting
 
 ## 🎥 기록
