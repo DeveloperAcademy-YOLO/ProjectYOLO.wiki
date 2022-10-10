@@ -1,5 +1,7 @@
 # Project YOLO
 
+- [👍 git Conventions](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/ProjectYOLO-git-Conventions)
+
 ## Links
 
 - [👨‍💻 Notion 🔗](https://www.notion.so/6d64e4d968aa48ad9616417a3cd8d676)
