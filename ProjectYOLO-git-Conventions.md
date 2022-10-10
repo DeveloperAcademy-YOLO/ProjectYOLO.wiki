@@ -17,7 +17,7 @@
     - EX) [feat] #2 Add Login View
 
 ### Branch convention
-- Dev branch는 직접 수정하지 않습니다.
+- dev branch는 직접 수정하지 않습니다.
 - Merge된 branch는 바로 삭제합니다.
     - Merge 이후에 수정사항이 생긴다면 새로 issue를 만들고 branch를 생성합니다.
 - 최대한 하나의 issue에 하나의 branch를 파서 해결합니다.
