@@ -1,6 +1,6 @@
 # ProjectYOLO git Conventions
 - Team YOLO의 Macro Project에서의 git Convention 입니다.
-- git Convention을 최대한 잘 지켜서 건전한 코드 리뷰 문화를 지향하고 레포지토리를 더욱 알차게 꾸며봅시다.
+- git Convention을 최대한 잘 지켜서 건전한 Code Review 문화를 지향하고 Repository를 더욱 알차게 꾸며봅시다.
 <img src = "https://user-images.githubusercontent.com/57012734/194938983-37fab98a-5712-42cd-84c7-b63d88690681.png" width = "10%" height = "10%">
 
 ### Commit convention
