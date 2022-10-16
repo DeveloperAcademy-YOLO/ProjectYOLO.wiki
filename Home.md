@@ -1,6 +1,6 @@
 # Project YOLO
 
-- [👍 git Conventions](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/ProjectYOLO-git-Conventions)
+- [👍 git Conventions](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/git-Conventions)
 
 ## Links
 
