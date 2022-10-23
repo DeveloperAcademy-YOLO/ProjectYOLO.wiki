@@ -77,5 +77,6 @@ extension Notification.Name {
 ```
 
 - 이제 확인을 해봅시다!
+
 ![Screen_Recording_2022-10-23_at_10_06_27_AM_AdobeExpress](https://user-images.githubusercontent.com/57012734/197368990-d345a76f-c1ef-4a93-bb54-9cd7e14028cf.gif)
 <img src = "https://user-images.githubusercontent.com/57012734/194938983-37fab98a-5712-42cd-84c7-b63d88690681.png" width = "20%" height = "20%">
