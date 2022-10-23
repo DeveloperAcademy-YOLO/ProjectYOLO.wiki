@@ -4,7 +4,7 @@
     <summary> Study </summary>
 
 - [Combine CombineCocoa MVVM](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/How-to-Use:-Combine---CombineCocoa---MVVM)
-
+- [Observer Pattern-Notification Center](https://github.com/DeveloperAcademy-YOLO/ProjectYOLO/wiki/Notification-Center---Observer-Pattern)
 </details>
 
 <details>
