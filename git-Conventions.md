@@ -10,7 +10,9 @@
     - [refactor] : 코드 리팩토링
     - [fix] : 버그 수정
     - [remove] : 파일 삭제
+    - [chore] : 파일 수정/이동, 빌드 업무 수정, 패키지 매니저 수정, 패키지 관리자 구성 등 업데이트, Production Code 변경 없음
     - [docs] : Documentation 변경
+
 - Composition
     - Tags + #(Issue number) + Message
         - 각각의 구성 요소 사이는 띄어쓰기로 구분됩니다.
